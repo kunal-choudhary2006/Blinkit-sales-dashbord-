@@ -80,7 +80,7 @@ Through this project, I gained practical experience in:
 - Understanding business performance through data.
   
 # Screen short/ Demo
-Show what the dashbord looks like -  
+Show what the dashbord looks like -  https://github.com/kunal-choudhary2006/Blinkit-sales-dashbord-/blob/main/blinkit%20sales%20analysis.png
 
 ## 👨‍💻 Author
 
